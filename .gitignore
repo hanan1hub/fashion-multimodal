@@ -1,0 +1,13 @@
+.venv/
+/data/raw/
+/data/processed/subset.parquet
+/data/processed/splits.json
+/data/processed/images/*.jpg
+/dist/
+/features/*.npy
+/features/*.joblib
+/features/extraction_times.json
+/results/models/
+/results/predictions/
+__pycache__/
+.ipynb_checkpoints/

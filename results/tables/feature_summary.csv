@@ -1,0 +1,5 @@
+modality,representation,dimension,extraction_seconds
+Image,CLIP ViT-B/32,512,1585.6229515000014
+Text,MiniLM,384,237.30514810001478
+Text,TF-IDF + SVD,128,2.5874047999968752
+Tabular,One-hot + scaled year,58,0.5807344000204466

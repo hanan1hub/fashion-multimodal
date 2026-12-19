@@ -1,0 +1,36 @@
+metric,value
+source_rows,44072
+source_columns,11
+complete_modality_rows,44072
+incomplete_modality_rows,0
+missing_usage_rows,0
+duplicate_name_values,5089
+rows_with_duplicate_names,18360
+duplicate_name_rows_beyond_first,13271
+missing_images,0
+corrupt_images,0
+most_common_image_size,60 × 80
+nonmodal_image_sizes,23
+excluded_usage_labels,"Smart Casual, Party, Travel, Home"
+rows_with_excluded_usage,123
+subset_rows,10000
+missing_id,0
+missing_gender,0
+missing_masterCategory,0
+missing_subCategory,0
+missing_articleType,0
+missing_baseColour,0
+missing_season,0
+missing_year,0
+missing_usage,0
+missing_productDisplayName,0
+missing_image,0
+train_rows,7000
+val_rows,1500
+test_rows,1500
+source_imbalance_ratio,34392.0
+retained_source_imbalance_ratio,14.666098081023454
+subset_imbalance_ratio,14.653558052434457
+train_imbalance_ratio,14.644385026737968
+val_imbalance_ratio,14.675
+test_imbalance_ratio,14.675

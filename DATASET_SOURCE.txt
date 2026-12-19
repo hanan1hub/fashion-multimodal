@@ -1,0 +1,19 @@
+Fashion Product Images (Small), Myntra catalogue
+Hugging Face: https://huggingface.co/datasets/ashraq/fashion-product-images-small
+Original collection: https://www.kaggle.com/datasets/paramaggarwal/fashion-product-images-small
+Pinned revision: 3859c76db2f6f3d3b9a3863345e3ccdbff75879d
+
+Automatic download
+Open notebooks/01_data_audit.ipynb with the fashion-mm kernel and Run All.
+The loader caches the pinned train Parquet files under data/raw/hub and
+writes the processed subset, stratified splits and JPEGs to data/processed.
+
+Manual pre-download
+From the project root with the pinned environment installed, run:
+.\.venv\Scripts\hf.exe download ashraq/fashion-product-images-small --repo-type dataset --revision 3859c76db2f6f3d3b9a3863345e3ccdbff75879d --include "data/train-*.parquet" --cache-dir data/raw/hub
+Then run notebook 01. Once the cache is complete, HF_HUB_OFFLINE=1 enables
+offline reading. Use the pinned Hugging Face data for reproducibility.
+
+For the submitted experiment outputs, the packaged processed data and
+feature arrays can be used directly. Follow the original source terms and
+applicable image rights when reusing the catalogue.

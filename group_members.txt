@@ -1,0 +1,17 @@
+Course: DS311 Data Mining, BSDS-02, Fall 2026
+Instructor: Dr. Rabia Irfan
+Project title: Multimodal Fashion Product Usage Classification: Is Combining Image, Text and Metadata Worth It?
+
+Hanan Majeed (519166)
+Dataset selection and understanding, data audit and problem formulation (notebook 01, src/data_utils.py, src/audit.py), modality-specific preprocessing and feature extraction (notebook 02, src/features.py), reproducibility, README.md, DATASET_SOURCE.txt, and submission packaging.
+Presents the problem, dataset, audit and features.
+
+Anas Norani (501231)
+Unimodal baselines (notebook 03, src/models.py), early and late multimodal fusion (notebook 04, src/fusion.py), and statistical comparison with bootstrap.
+Presents baselines and fusion design and results.
+
+Noor ul Saba (502321)
+Missing-modality robustness (notebook 05, src/robustness.py), final comparison, cost analysis, interpretability and the engineering decision (notebook 06, src/evaluation.py), slides, and the project report.
+Presents robustness, the final comparison and the engineering decision.
+
+All members reviewed the complete pipeline together and can explain every notebook.

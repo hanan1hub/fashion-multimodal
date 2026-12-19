@@ -1,0 +1,19 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+datasets==5.2.0
+pandas==3.1.2
+numpy==2.5.5
+scikit-learn==1.10.0
+matplotlib==3.11.2
+seaborn==0.13.2
+pillow==13.0.0
+torch==2.16.0+cpu
+transformers==5.27.1
+sentence-transformers==6.3.0
+tqdm==4.70.2
+jupyter==1.1.1
+ipykernel==7.4.0
+scipy==1.18.1
+joblib==1.6.0
+python-docx==1.2.0
+python-pptx==1.0.2

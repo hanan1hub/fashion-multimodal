@@ -1,0 +1,7 @@
+case,id,product,truth,early_fusion,reference
+Fusion corrected MiniLM,7130,Urban Yoga Men's White T-shirt,Casual,Casual,Sports
+Fusion corrected MiniLM,7224,Rockport Men's Trinchero Black Shoe,Formal,Formal,Sports
+Fusion corrected MiniLM,4042,Rajasthan Royals Kids Authentic Replica Cricket Jersey,Sports,Sports,Casual
+All eight models missed,38386,Peter England Men Black Belt,Casual,Formal,Formal
+All eight models missed,26347,DKNY Women Beige Dial Chronograph Watch NY8322,Formal,Casual,Casual
+All eight models missed,28677,Proline Men Red T-shirt,Sports,Casual,Casual
